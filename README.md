@@ -40,3 +40,7 @@ npm run build   # outputs to dist/
 ```
 
 Deploys to Vercel as a static Vite site with zero configuration.
+
+## Author
+
+Built by [Muhammad Qasim Omer](https://www.mqasimomer.com/), full-stack developer and QA engineer in Lahore. More projects at [mqasimomer.com](https://www.mqasimomer.com/work/) and on [LinkedIn](https://www.linkedin.com/in/mqasimomer).
